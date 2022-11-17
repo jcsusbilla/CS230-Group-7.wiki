@@ -20,11 +20,11 @@ Despite how much the economy inflates, we'll do our best to keep our prices reas
 As mentioned blind people are just one case, Another could be elderly. Giving hope where it feels impossible not only gives us strength to keep going as a compy but also to see the emotion expressed by those who receive it. I sure hope we didn't break the crying feature on humans.
 
 
-Small Business | National Eye Institute
-Current Funding Opportunities | National Eye Institute
+"National Eye Institute Small Business Funding Opportunity":https://www.nei.nih.gov/grants-and-training/funding-opportunities/programs-and-research-priorities/small-business
+"National Eye Institute Current Funding Opportunities":https://www.nei.nih.gov/grants-and-training/funding-opportunities/current-funding-opportunities
 National Eye Institute Small Business Grant provides federal funding for research and development for innovative companies to assist them in achieving commercialization. There are also other funding opportunities available gathered by the NEI that are provided by the NEI or other organizations.
 
-The MedTech Conference | Leading Global Medtech Industry Event
+"The MedTech Conference":https://themedtechconference.com/
 There is the MedTech Conference held annually that focuses on global innovators in medical technology. We can learn from others in their experiences in the medtech field and apply their knowledge to our operations at Carrot.
 
 
