@@ -1,6 +1,9 @@
 1. Be of benefit to people. We want to ensure our devices are properly tested to ensure strictly positive experiences in the lives of people using our devices. We will make sure that people are given ample learning time to get used to assisted vision. We will ensure that healthcare providers are equipped with the tools necessary to upkeep these devices for people. 
+
 2. Do not harm people. Our devices will be tested to ensure people will never be worse off with our devices than when they were without it. Environmental hazards to the device can not result in misfired or awry signals being sent to the optic nerve. 
+
 3. Be accountable and proactive. Problems may arise with people’s use of the device, so we must be prepared to make proper fixes to the devices when they have issues. We will ensure we allocate the resources for maintenance of existing devices. 
+
 4. Ensure user privacy. It may be necessary for us to receive analytical data from users’ devices for device improvement purposes. We will ensure that users’ data from devices will be accessed and utilized only for explicitly stated purposes and nothing else we do not have their permission for. We will implement thorough security measures for protecting user’s stored data from unauthorized parties.
 
 
