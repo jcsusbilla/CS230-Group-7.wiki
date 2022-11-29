@@ -6,9 +6,7 @@ Our company name is Carrot -- based on the myth that carrots improve one's visio
 
 The long-term vision of our company is to aid and provide sight to those people who cannot see or have bad eyesight.
 
-
 We formed our idea based on the topic of technology that hasn't yet been invented. Specifically technology that will help better and change the lives of those in need. Of our many ideas, we chose to base our fictitious company around bionic body parts. Specifically, a bionic eye.
-
 
 Question:
 Why are we doing this?
@@ -25,6 +23,7 @@ Whom is this meant for?
 Answer:
 As mentioned blind people are just one case, Another could be elderly. Giving hope where it feels impossible not only gives us strength to keep going as a comply but also to see the emotion expressed by those who receive it. I sure hope we didn't break the crying feature on humans.
 
+*External Opportunities*
 
 "National Eye Institute Small Business Funding Opportunity":https://www.nei.nih.gov/grants-and-training/funding-opportunities/programs-and-research-priorities/small-business
 "National Eye Institute Current Funding Opportunities":https://www.nei.nih.gov/grants-and-training/funding-opportunities/current-funding-opportunities
@@ -33,34 +32,28 @@ National Eye Institute Small Business Grant provides federal funding for researc
 "The MedTech Conference":https://themedtechconference.com/
 There is the MedTech Conference held annually that focuses on global innovators in medical technology. We can learn from others in their experiences in the medtech field and apply their knowledge to our operations at Carrot.
 
+*Team*
 
 James Baldinger is a student in Computer Science at CSU East Bay. He is aiming to work in software development after graduating. He shows an attention to detail in his work and emphasizes teamwork to accomplish goals. For Carrot, he will ensure all necessary steps are taken in order for successful operations.
 !https://user-images.githubusercontent.com/23460920/202551231-609a9d5c-7839-489b-8a97-bf41dc341fed.jpg!
 
-
 Thomas Low is a minimalist optimizer human being for over 20 years, but in the last 5 years has been developing and evolving as a program. Thomas is a reserved individual who will get the job done, ask and you'll get an honest or comical response. Thomas is involved with Carrot Inc. and Team For productions. Currently a student at California State East Bay, Thomas has ambitions to help usher in web 3.0 and build a safe web space. Will Thomas and friends succeed? Find out next time!
 !https://user-images.githubusercontent.com/38264357/202827601-e55e0285-8b70-4cbf-9bf2-a6bf5be6cb23.jpg!
-
-
 
 Humza Mahmood is a student majoring in Computer Science at CSU East Bay. Working towards getting a certificate in Cyber Security. He acknowledges that there are some goals that are difficult to climb over but he understands to achieve greatness, you must overcome many burdens. He keeps this in mind as he continues to work at Carrot Inc.
 !https://user-images.githubusercontent.com/112655414/202827022-993eb32e-34b4-4e70-a0a8-06613cd3eeb6.png!
 
-
 JC Susbilla was a former Engineering student at SJSU and is now studying Computer Science at CSU East Bay. He wishes to use combine his learnings and use them to make in impact in this world. His favorite traits about himself are his attention to detail resulting from his time scale modeling and working on cars along with teamwork from the years he spent playing sports. At Carrot Inc. these are traits that he uses to inspire abstract ideas that move the company forward.
 !https://user-images.githubusercontent.com/38264357/202827545-424f0695-97dd-4780-8995-bf7a8623bfcd.jpg!
 
-
-
-
-
+*Strategy*
 
 Carrot Inc. strives to be a human/eco friendly company. Unfortunately, that is not the case for every tech company and Carrot Inc. strives to be better than these companies. There was lawsuit against some technology giants, some being Apple, Dell, and Microsoft, regarding proper working conditions. We aspire to provide the best quality products for our customers, and that requires the best quality treatment towards everyone involved in the manufacturing of our products. Our company's future is defined by the morals we implement from day 1.
 
 OKR 1 (Finished Product): After 18 months, our goal is to have a fully functional and marketable product.
 Experiments: We can send prototypes to a test group and ask them how they would rate the product (1-10) along with their ideas about what we can do to improve our product and service.
 
-OKR 2 (1000 Sales): By the end of year 3, our goal is to have 10000+ sales.
+OKR 2 (10000 Sales): By the end of year 3, our goal is to have 10000+ sales.
 We want to make our product as accessible and affordable as possible.
 
 Experiments: Find a potential pool of buyers and survey them to find out if they'd be more inclined to buy if payment plans or warranties were offered.
@@ -77,5 +70,6 @@ Experiments: Collect feedback from at least 25 customers every month. This would
 How we differentiate from other companies:
 We aspire to be an environmentally sustainable and human-rights friendly company all while providing affordable prices. Unlike many companies, our goal isn't to maximize profits, it is to maximize success stories.
 
+*Slogan*
 
 Perceive reality.
