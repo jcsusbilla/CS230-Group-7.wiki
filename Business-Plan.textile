@@ -7,17 +7,20 @@ The long-term vision of our company is to aid and provide sight to those people 
 We formed our idea based on the topic of technology that hasn't yet been invented. Specifically technology that will help better and change the lives of those in need. Of our many ideas, we chose to base our fictitious company around bionic body parts. Specifically, a bionic eye.
 
 
-Questions:
+Question:
 Why are we doing this?
-How will we stay true to making it ethical (affordable and safe)?
-Whom is this meant for?
-
 Answer:
 What emotions do you feel when you sew a person walking their white cane side to side? You might ask "What are you doing with your white cane"? They reply, "what's white"? Our eyes are taken for granted every day, but imagine not even knowing what colors look like, or what your family looks like. No one should be subjected to such pain. That's why we do what we do.
 
+Question:
+How will we stay true to making it ethical (affordable and safe)?
+Answer:
 Despite how much the economy inflates, we'll do our best to keep our prices reasonable. To stay true the best way is to remember why we started down this journey of a million steps. Why are we doing this?
 
-As mentioned blind people are just one case, Another could be elderly. Giving hope where it feels impossible not only gives us strength to keep going as a compy but also to see the emotion expressed by those who receive it. I sure hope we didn't break the crying feature on humans.
+Question:
+Whom is this meant for?
+Answer:
+As mentioned blind people are just one case, Another could be elderly. Giving hope where it feels impossible not only gives us strength to keep going as a comply but also to see the emotion expressed by those who receive it. I sure hope we didn't break the crying feature on humans.
 
 
 "National Eye Institute Small Business Funding Opportunity":https://www.nei.nih.gov/grants-and-training/funding-opportunities/programs-and-research-priorities/small-business
