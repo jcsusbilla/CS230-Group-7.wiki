@@ -1,3 +1,25 @@
+OKR 1 (Finished Product): After 18 months, our goal is to have a fully functional and marketable product.
+Experiments: We can send prototypes to a test group and ask them how they would rate the product (1-10) along with their ideas about what we can do to improve our product and service.
+
+OKR 2 (10000 Sales): By the end of year 3, our goal is to have 10000+ sales.
+We want to make our product as accessible and affordable as possible.
+
+Experiments: Find a potential pool of buyers and survey them to find out if they’d be more inclined to buy if payment plans or warranties were offered.
+
+OKR 3 (Company Growth): By the end of year 4, our goal is to grow the Carrot Inc. family to at least 3000 employees. We want to make Carrot Inc. an enjoyable place to work. We want to be a job that someone loves and looks forward to everyday.
+Experiments We can implement employee surveys asking their satisfaction (1-10) along with their opinions on how to improve the culture of our company. Asking them if they would refer this job to a friend in order to understand their true feelings about the work environment at Carrot Inc.
+
+OKR 4 (Launch New Product): By the end of year 4, our goal is to be able to provide for people with other disabilities that hinder them from enjoying life to the fullest.
+Experiment: Receive customer input for 5 different products they would like to see our world have and go with the top 3.
+
+OKR 5 (Happy Customers): Once sales are heavy and steady, it is our goal to maintain excellent customer service.
+Experiments: Collect feedback from at least 25 customers every month. This would increase customer retention/referral and create awareness about our company. Asking customers to rate our product from (1-10) and what we need to improve on will allow us to make the essential changes to improve the quality of our product. We can closely watch our Customer Service team and monitor their success rates in solving cases (minimum 90% success rate).
+
+How we differentiate from other companies:
+We aspire to be an environmentally sustainable and human-rights friendly company all while providing affordable prices. Unlike many companies, our goal isn’t to maximize profits, it is to maximize success stories.
+
+*Experimentation*
+
 We can use cameras to send data to a computer that converts the visual data to the same signals that optic nerves receive. Look into the research on how the brain processes signal from the optic nerve. 
 Strategy - replace what's broken, not everything
 Lens - this can be built organic or artificial
@@ -11,5 +33,6 @@ Computers/microcomputers - record data
 cameras - compare the quality image made by the artificial retina
 EMG Machine - to better understand the relationship between what color and pulse is sent. This will help map out our color scale.
 
+*Priorities*
 
 The highest priority for us is to test the neurons linking. Being the first concept to be researched and developed, this will ensure the product is safe and highly refined. Also, this is our biggest problem to digest. Working on it first will be crucial to optimizing our timeline.
