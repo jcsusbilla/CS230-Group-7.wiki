@@ -1,3 +1,5 @@
+*Ethics Policies*
+
 1. Be of benefit to people. We want to ensure our devices are properly tested to ensure strictly positive experiences in the lives of people using our devices. We will make sure that people are given ample learning time to get used to assisted vision. We will ensure that healthcare providers are equipped with the tools necessary to upkeep these devices for people. 
 
 2. Do not harm people. Our devices will be tested to ensure people will never be worse off with our devices than when they were without it. Environmental hazards to the device can not result in misfired or awry signals being sent to the optic nerve. 
@@ -6,10 +8,13 @@
 
 4. Ensure user privacy. It may be necessary for us to receive analytical data from users’ devices for device improvement purposes. We will ensure that users’ data from devices will be accessed and utilized only for explicitly stated purposes and nothing else we do not have their permission for. We will implement thorough security measures for protecting user’s stored data from unauthorized parties.
 
+5. Follow FDA, CMS, and FTC rules for testing and development. Maintaining good ethics in product development demands forethought. Federal agencies such as the FDA, CMS, and FTC establish guidelines for ethical testing that companies must follow when testing and developing their products. By following and expanding from these agencies’ guidelines for safe and ethical testing, our company goals will be ensured to reach achievement without bad ethical practices. 
+
+*Board*
 
 3 leaders in the technology industry that our company would love to have on our board are Elon Musk, Salman Khan, and Steve Jobs. 
-* Elon Musk would be a perfect pick to add to our board simply because of how revolutionary he has proven to be. He has developed and grown many companies of different technological aspirations and has reshaped their respective markets. 
+* Elon Musk would be a perfect pick to add to our board simply because of how revolutionary he has proven to be. He has developed and grown many companies of different technological aspirations and has reshaped their respective markets. We believe his vision to seeing the room for innovation in the world will assist us in determining the best course of action to bringing our devices to people in the most effective way possible. 
 
 * Another perfect fit for our board would be Salman Khan, the creator of Khan Academy. He may not seem to be much of a technological leader from a technological aspect. He is more of inspiration as he used technology to make the world a better place by giving the world a form of free education. It’s our goal to make the world a better place by providing sight for a reasonable price. 
 
-* Another technological leader we would love to have on our board is Steve Jobs. His advanced and forward thinking allowed him to create a successful company that utilizes unconventional product and business strategies.
+* Another technological leader we would love to have on our board is Steve Jobs. His advanced and forward thinking allowed him to create a successful company that utilizes unconventional product and business strategies. Jobs had an ability to know what was needed by people and what were the steps necessary to bringing those ideas to fruition. Taking inspiration from Jobs’s abilities, we can determine the necessary applications for a bionic eye. 
