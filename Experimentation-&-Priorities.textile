@@ -37,6 +37,11 @@ After prototyping for 18 months, our goal is to have a functional unit with mini
 
 Experiments: We can send prototypes to control groups. Each group with test an aspect of our product. For example, an aesthetic group could help with the vessel design, and a unity group could test heat, cold, and debris control. After a week of daily runtime, we'll have each volunteer submit a daily report that records any concerns and experiments they have. This will help us keep a track record, allowing us to see negative correlation trends.
 
+OKR 2 (10000 Sales): By the end of year 3, our goal is to have 10000+ sales/pre-orders.We are aware that the cost for a unit is going to be higher, but in due time its price will drop. To make our product as accessible and affordable as possible, we need funding, and the best way is through exposure. Who knows, the government might also buy into it.
+
+Experiments: 
+With our in-use group, will have them report to the medical center that offers our products. Instead of a daily log, it can be spaced more like weekly to monthly. Simler to our OKR1, this one is more long-term and allows us to ensure that we are evaluating and constantly improving the faults.
+
 *Priorities*
 
 The highest priority for us is to test the neurons linking. Being the first concept to be researched and developed, this will ensure the product is safe and highly refined. Also, this is our biggest problem to digest. Working on it first will be crucial to optimizing our timeline.
