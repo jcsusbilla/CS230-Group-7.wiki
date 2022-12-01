@@ -23,13 +23,6 @@ EMG Machine - To better understand the relationship between what color and pulse
 
 After prototyping for 18 months, our goal is to have a functional unit with minimalist features. This unit should be able to read and send electrical pulses. At its best, it should be able to do mono-chrome and half a day of operation time.
 
-Experiments: 
-
-*OKR 2* (10000 Sales): By the end of year 3, our goal is to have 10000+ sales/pre-orders. We are aware that the cost for a unit is going to be higher, but in due time its price will drop. To make our product as accessible and affordable as possible, we need funding, and the best way is through exposure. Who knows, the government might also buy into it.
-
-Experiments: 
-With our in-use group, will have them report to the medical center that offers our products. Instead of a daily log, it can be spaced more like weekly to monthly. Similar to our OKR1, this one is more long-term and allows us to ensure that we are evaluating and constantly improving the faults.
-
 *Priorities*
 
 The highest priority for us is to test the neuron transmission to the brain. Our biggest fear is sending unintended signals to a patient's brain which can cause sensory harm. Being the first concept to be researched and developed, this will ensure the product is safe and highly refined. Also, this is our biggest problem to digest as there are many ways faults can occur, so extensive testing to ensure safety measures against signal misfiring will be conducted. Working on it first will be crucial to optimizing our timeline.
