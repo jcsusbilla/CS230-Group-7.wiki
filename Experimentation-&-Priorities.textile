@@ -33,6 +33,10 @@ Computers/microcomputers - record data
 cameras - compare the quality image made by the artificial retina
 EMG Machine - to better understand the relationship between what color and pulse is sent. This will help map out our color scale.
 
+After prototyping for 18 months, our goal is to have a functional unit with minimalist features. This unit should be able to read and send electrical pulses. At its best, it should be able to do mono-chrome and half a day of operation time.
+
+Experiments: We can send prototypes to control groups. Each group with test an aspect of our product. For example, an aesthetic group could help with the vessel design, and a unity group could test heat, cold, and debris control. After a week of daily runtime, we'll have each volunteer submit a daily report that records any concerns and experiments they have. This will help us keep a track record, allowing us to see negative correlation trends.
+
 *Priorities*
 
 The highest priority for us is to test the neurons linking. Being the first concept to be researched and developed, this will ensure the product is safe and highly refined. Also, this is our biggest problem to digest. Working on it first will be crucial to optimizing our timeline.
